@@ -21,15 +21,20 @@
 
 2. Link it to a local folder on your computer.
 
-`$ `
+`$ echo "# github_tutorial" >> README.md`
 
 `$ git init`
 
-`$ git init`
+`$ git add README.md`
 
-`$ git init`
+`$ git commit -m "first commit"`
 
-3. Create a README file.
+`$ git branch -M main`
+
+`$ git remote add origin https://github.com/mwoodb/github_tutorial.git`
+
+`$ git push -u origin main`
+
 
 4. Edit your task code and push changes.
 
