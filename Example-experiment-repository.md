@@ -21,6 +21,14 @@
 
 2. Link it to a local folder on your computer.
 
+`$ `
+
+`$ git init`
+
+`$ git init`
+
+`$ git init`
+
 3. Create a README file.
 
 4. Edit your task code and push changes.
@@ -28,4 +36,5 @@
 
 # Step 3: Create a project
 
+1. Name the project and choose a template
 
