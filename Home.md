@@ -3,6 +3,6 @@
 Welcome to the github_tutorial wiki!
 
 
-## Table of Contents  
-[[What is GitHub?]] 
-[[Example experiment repo]]
+First we'll briefly go over, [[What is GitHub?]] 
+
+Then we'll walk through creating an [[Example experiment repository]] with a task in jsPsych.
