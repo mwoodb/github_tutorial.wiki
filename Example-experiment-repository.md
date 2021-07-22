@@ -41,9 +41,11 @@ A repository is essentially a folder to hold all the files for a project and tra
 4. Edit your task code and push changes.
 
 
-# Step 3: Invite collaborators
+# Step 3: Work with collaborators
 
+1. Invite collaborators to repository.
 
+2. Create a branch for yourself
 
 
 # Step 4: Create a project
