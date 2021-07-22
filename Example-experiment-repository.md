@@ -92,4 +92,7 @@ A project is a way to track issues or milestones.
 > Milestones are another way to track progress on a project. For example, when developing a task there could be separate milestones for different versions or different stages of data collection.
 
 
+# Step 5: Publish as a website
 
+
+# Step 6: Saving data to a separate repo on Github
