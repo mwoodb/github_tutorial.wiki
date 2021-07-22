@@ -1,7 +1,11 @@
-### Table of Contents
 [Step 1: Create an account](#step1)
 
 [Step 2: Create a repository](#step2)
+
+[Step 3: Work with collaborators](#step3)
+
+[Step 4: Create a project](#step4)
+
 
 ![](https://media.giphy.com/media/5jYt43Rzz83SeKR4oU/giphy)
 
