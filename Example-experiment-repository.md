@@ -17,6 +17,8 @@
 
 # Step 2: Create a repository
 
+A repository is essentially a folder to hold all the files for a project and track changes.
+
 1. Choose a name and write a description.
 
 2. Link it to a local folder on your computer.
@@ -41,6 +43,8 @@
 
 # Step 3: Create a project
 
+A project is a way to track issues or milestones.
+
 1. Name the project and choose a template
 
 > This will create a board that organizes issues and tasks. 
@@ -48,6 +52,8 @@
 > For example, you can have columns like *To Do* and *In progess* that track whether specific issues have been resolved.
 > This can be automated so that when you close an issue it is automatically transferred from *To Do* to *Done*.
 
-2. Create a new issue.
+2. Create new issues.
+
+3. Create milestones.
 
 
