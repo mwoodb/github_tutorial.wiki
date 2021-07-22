@@ -23,7 +23,7 @@ A repository is essentially a folder to hold all the files for a project and tra
 
 2. Link it to a local folder on your computer.
 
-> `$ echo "# github_tutorial" >> README.md`
+> `$ echo "Example of an experiment repo" >> README.md`
 >
 > `$ git init`
 >
@@ -45,7 +45,25 @@ A repository is essentially a folder to hold all the files for a project and tra
 
 1. Invite collaborators to repository.
 
-2. Create a branch for yourself
+2. Create a branch for yourself.
+
+> A branch is where you can work on a copy of the code that might not be ready to be in the main version. 
+
+![](https://guides.github.com/activities/hello-world/branching.png)
+
+To make a new branch:
+
+> `$ git checkout -b <new-branch>`
+
+Or to move to an existing one:
+
+> `$ git fetch --all`
+> `$ git checkout <branch-name>`
+
+
+3. Open a pull request.
+
+> To propose your changes and incorporate them into a different branch (e.g. main), you can make a *pull request*. After the request is made you or a collaborator can review the changes and *merge* them into the other branch.
 
 
 # Step 4: Create a project
