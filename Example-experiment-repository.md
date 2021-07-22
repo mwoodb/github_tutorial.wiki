@@ -41,7 +41,12 @@ A repository is essentially a folder to hold all the files for a project and tra
 4. Edit your task code and push changes.
 
 
-# Step 3: Create a project
+# Step 3: Invite collaborators
+
+
+
+
+# Step 4: Create a project
 
 A project is a way to track issues or milestones.
 
@@ -54,6 +59,11 @@ A project is a way to track issues or milestones.
 
 2. Create new issues.
 
+> Issues can be anything from bugs to new features that need to be added. These can be assigned to specific projects, milestones, and people.
+
 3. Create milestones.
+
+> Milestones are another way to track progress on a project. For example, when developing a task there could be separate milestones for different versions or different stages of data collection.
+
 
 
