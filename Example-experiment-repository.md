@@ -70,6 +70,8 @@ Or to move to an existing one:
 
 A project is a way to track issues or milestones.
 
+![](https://github.com/mwoodb/github_tutorial/blob/main/github-project-screenshot.png)
+
 1. Name the project and choose a template
 
 > This will create a board that organizes issues and tasks. 
