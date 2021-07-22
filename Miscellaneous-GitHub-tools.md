@@ -11,3 +11,4 @@ This is different from *cloning* a repo where you have a copy of all the files o
 
 **Insights**
 
+Look at activity and traffic in your repo.
