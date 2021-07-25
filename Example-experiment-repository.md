@@ -31,19 +31,15 @@ A repository is essentially a folder to hold all the files for a project and tra
 
 2. Link it to a local folder on your computer.
 
-> `$ echo "Example of an experiment repo" >> README.md`
->
-> `$ git init`
->
-> `$ git add README.md`
->
-> `$ git commit -m "first commit"`
->
-> `$ git branch -M main`
->
-> `$ git remote add origin https://github.com/mwoodb/github_tutorial.git`
->
-> `$ git push -u origin main`
+```
+echo "Example of an experiment repo" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/mwoodb/github_tutorial.git
+git push -u origin main
+```
 
 
 4. Edit your task code and push changes.
@@ -61,12 +57,16 @@ A repository is essentially a folder to hold all the files for a project and tra
 
 To make a new branch:
 
-> `$ git checkout -b <new-branch>`
+```
+git checkout -b <new-branch>
+```
 
 Or to move to an existing one:
 
-> `$ git fetch --all`
-> `$ git checkout <branch-name>`
+```
+git fetch --all
+git checkout <branch-name>
+```
 
 
 3. Open a pull request.
@@ -98,7 +98,7 @@ A project is a way to track issues or milestones.
 
 # Step 5: Publish as a website
 
-1. Go to Settings > Pages
+1. Go to repository Settings > Pages
 
 2. Choose a branch and folder as the source (e.g. *main* branch, root (/) folder). Make sure there is an *index.html* file here which will be the main page.
 
@@ -113,10 +113,14 @@ Already setup for both macklab and BuddingMindsLab organizations (*savejs*).
 1. Create **private** repository for storing data.
 2. Create folder within repository for data files (*/data*).
 3. Write a serverless function to receive data from experiments and save it to the *data* folder.
->  * Function receives POST requests from verified experiments (allowed sources specified by 'Access-Control-Allow-Origin')
->  * Parses data sent from the experiment
->  * Connect to *savejs* repository via GitHub token
->  * Makes a commit to the *data* folder, saving the participant's data as a new file
+>  Function receives POST requests from verified experiments (allowed sources specified by 'Access-Control-Allow-Origin')
+>
+>  Parses data sent from the experiment
+>
+>  Connect to *savejs* repository via GitHub token
+>
+>  Makes a commit to the *data* folder, saving the participant's data as a new file
+
 > For more help: <br>
 > [Netlify Serverless Functions documentation](https://docs.netlify.com/functions/build-with-javascript/)<br>
 > [Tutorial on writing Netlify serverless functions](https://itnext.io/how-to-build-and-deploy-serverless-functions-to-netlify-d37418f6f7be)
@@ -138,20 +142,21 @@ Already setup for both macklab and BuddingMindsLab organizations (*savejs*).
 4. Check connection
 5. Send POST request
 
-> e.g. 
-> 
-> `var xhr = new XMLHttpRequest(); <br>
-   xhr.open('POST','https://savejs.netlify.app/.netlify/functions/savejs'); <br>
-   xhr.setRequestHeader('Content-Type','application/json'); <br>
-   xhr.onload = function(){ <br>
-        if(xhr.status==200){ <br>
-               var response=JSON.parse(xhr.responseText); <br>
-                    console.log(response.success); <br>
-        } <br>
-        else { <br>
-               console.log("failed to send data"); <br>
-        } <br>
-   }; <br>
-   xhr.send(JSON.stringify(data)); <br>
-   console.log("success sending data");`
+e.g. 
+```
+var xhr = new XMLHttpRequest(); 
+xhr.open('POST','https://savejs.netlify.app/.netlify/functions/savejs');
+xhr.setRequestHeader('Content-Type','application/json');
+xhr.onload = function(){
+    if(xhr.status==200){
+         var response=JSON.parse(xhr.responseText);
+         console.log(response.success);
+    } 
+    else { 
+         console.log("failed to send data");
+    } 
+};
+xhr.send(JSON.stringify(data)); 
+console.log("success sending data");
+```
 
