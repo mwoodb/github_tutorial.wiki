@@ -94,5 +94,14 @@ A project is a way to track issues or milestones.
 
 # Step 5: Publish as a website
 
+1. Go to Settings > Pages
+
+2. Choose a branch and folder as the source (e.g. *main* branch, root (/) folder). Make sure there is an 'index.html' file here as the main page.
+
+3. Check the site link provided.
+
 
 # Step 6: Saving data to a separate repo on Github
+
+1. 
+
