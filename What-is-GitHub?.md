@@ -1,4 +1,4 @@
-GitHub is an online host for software development - but essentially project management for anyone.
+GitHub is an online host for software development - but essentially project management for anyone!
 
 ![GitHub logo](https://image.flaticon.com/icons/png/512/25/25231.png)
 
