@@ -1,4 +1,4 @@
-[Step 1: Create an account](#step-1-create-an-account)
+[Step 1: Create a GitHub account](#step-1-create-a-github-account)
 
 [Step 2: Create a repository](#step-2-create-a-repository)
 
@@ -14,7 +14,7 @@
 ![](https://media.giphy.com/media/5jYt43Rzz83SeKR4oU/giphy)
 
 
-# Step 1: Create an account
+# Step 1: Create a GitHub account
 
 1. [Install git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
