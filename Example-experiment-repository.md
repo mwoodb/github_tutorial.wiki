@@ -6,6 +6,10 @@
 
 [Step 4: Create a project](#step4)
 
+[Step 5: Publish as a website](#step5)
+
+[Step 6: Saving participant data](#step6)
+
 
 ![](https://media.giphy.com/media/5jYt43Rzz83SeKR4oU/giphy)
 
@@ -101,7 +105,7 @@ A project is a way to track issues or milestones.
 3. Check the site link provided.
 
 
-# Step 6: Saving data to a separate repo on Github
+# Step 6: Saving participant data
 
 1. 
 
