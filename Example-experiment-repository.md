@@ -1,4 +1,4 @@
-[Step 1: Create an account](#step1)
+[Step 1: Create an account](#step-1:-create-an-account)
 
 [Step 2: Create a repository](#step2)
 
