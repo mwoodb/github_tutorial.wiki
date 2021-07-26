@@ -139,7 +139,7 @@ Already setup for both macklab and BuddingMindsLab organizations (*savejs*).
 ## Send data from experiment site
 1. At end of jsPsych experiment, organize data into an object. The object must include an `{"experiment": <name>}` field specifying the folder within */data* the file should be saved in.
 2. Create new XMLHttpRequest
-> Open POST to netlify site (e.g. "https://mwoodb-savejs.netlify.app/.netlify/functions/savejs") <br>
+> Open POST to netlify site (e.g. "https://savejs.netlify.app/.netlify/functions/savejs") <br>
 3. Set header information
 4. Check connection
 5. Send POST request
