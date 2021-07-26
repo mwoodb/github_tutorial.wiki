@@ -16,6 +16,8 @@ GitHub is an online host for software development - but essentially project mana
 
 > Share analysis or experiment task code, create open-source software that can be used by others, etc.
 
+> e.g MRtrix (https://github.com/MRtrix3/mrtrix3)
+
 4. Project management
 
 > Keep track of issues or goals as you go.
