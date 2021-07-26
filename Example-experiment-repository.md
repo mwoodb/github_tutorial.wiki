@@ -27,9 +27,11 @@
 
 A repository is essentially a folder to hold all the files for a project and track changes.
 
-1. Choose a name and write a description.
+1. Click Repositories > New
 
-2. Link it to a local folder on your computer.
+2. Choose a name and write a description.
+
+3. Link it to a local folder on your computer.
 
 ```
 echo "Example of an experiment repo" >> README.md
