@@ -22,6 +22,24 @@
 
 3. Join the lab organization(s)
 
+4. Create + use personal access token
+> a. Create token: Account Settings -> Developer Settings -> Personal Access Token -> Generate new token)
+
+> b. Copy token 
+
+> c. On commandline, configure user settings (add in github username and email):
+> ```
+> git config --global user.name "<username>"
+> git config --global user.email "<email>"
+> ```
+
+> e. Set to save git password:
+> ```
+> git config --global credential.helper cache
+> ```
+
+> f. Use token as password when first push to a repo (i.e. when asks for username and password). User info will now be saved and won't need to be reused in the future.
+
 
 # Step 2: Create a repository
 
@@ -44,7 +62,23 @@ git push -u origin main
 ```
 
 
+## 2A: Clone an existing repository
+
+1. Copy repository link on github (Code -> under HTTPS)
+2. On terminal in the folder you want to clone to:
+
+```
+git clone <link to repo>
+```
+
 4. Edit your task code and push changes.
+
+
+```
+git add .
+git commit -m "descriptive message here"
+git push origin <branch name>
+```
 
 
 # Step 3: Work with collaborators
